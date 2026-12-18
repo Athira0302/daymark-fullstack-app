@@ -51,7 +51,7 @@ jobs:
           envs: MONGO_URI
           script: |
 
-          sudo docker network create todoapp-network || true 
+           sudo docker network create todoapp-network || true 
             sudo docker pull athira2raj/backend-images:latest
             sudo docker pull athira2raj/frontend-images:latest
 
